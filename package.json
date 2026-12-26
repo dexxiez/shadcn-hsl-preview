@@ -83,7 +83,7 @@
     "@types/vscode": "1.88.0",
     "@typescript-eslint/eslint-plugin": "^8.69.0",
     "@typescript-eslint/parser": "^8.74.0",
-    "@vscode/test-cli": "^0.0.15",
+    "@vscode/test-cli": "^0.0.16",
     "@vscode/test-electron": "^2.5.2",
     "eslint": "^9.22.0",
     "prettier": "3.5.3",
